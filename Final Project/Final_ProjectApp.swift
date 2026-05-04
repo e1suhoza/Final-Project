@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct Final_ProjectApp: App {
+    @StateObject private var store = RestaurantStore()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(store)
         }
     }
 }
